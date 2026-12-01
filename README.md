@@ -3,7 +3,7 @@
 Full-stack and backend engineer, B.Tech IT at Dharmsinh Desai University (graduating May 2027).
 I build tested, deployed web systems in **Java / Spring Boot** and **TypeScript / React**, plus applied AI with measured evaluation.
 
-**Open to SWE and backend internships from December 2026** · Ahmedabad / remote
+**Open to SWE and backend internships: available now** · Ahmedabad / remote
 
 ## Featured work
 
